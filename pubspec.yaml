@@ -1,0 +1,22 @@
+name: ble_framed_protocol
+description: >-
+  Encode and decode XOR-checksummed framed-byte protocols common to industrial
+  BLE devices (e-locks, GPS trackers, Nordic NUS clones). Configurable header
+  and trailer bytes; pure Dart, no Flutter dependency.
+version: 0.1.0
+repository: https://github.com/kaysman/ble_framed_protocol
+issue_tracker: https://github.com/kaysman/ble_framed_protocol/issues
+
+topics:
+  - ble
+  - bluetooth
+  - protocol
+  - framing
+  - codec
+
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
